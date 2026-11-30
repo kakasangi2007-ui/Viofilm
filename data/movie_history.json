@@ -4314,5 +4314,19 @@
     "tmdb_id": 830721,
     "year": "2023",
     "rating": 6.3
+  },
+  {
+    "title": "Kiki's Delivery Service",
+    "date": "2026-12-01T02:19:53.583931",
+    "tmdb_id": 16859,
+    "year": "1989",
+    "rating": 7.8
+  },
+  {
+    "title": "Gohan",
+    "date": "2026-12-01T02:19:53.583931",
+    "tmdb_id": 1319522,
+    "year": "2026",
+    "rating": 7.1
   }
 ]

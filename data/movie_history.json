@@ -4356,5 +4356,19 @@
     "tmdb_id": 1125627,
     "year": "2026",
     "rating": 6.5
+  },
+  {
+    "title": "A Clockwork Orange",
+    "date": "2026-12-02T18:41:42.638974",
+    "tmdb_id": 185,
+    "year": "1971",
+    "rating": 8.2
+  },
+  {
+    "title": "Insidious: Out of the Further",
+    "date": "2026-12-02T18:41:42.638974",
+    "tmdb_id": 1291595,
+    "year": "2026",
+    "rating": 7.6
   }
 ]

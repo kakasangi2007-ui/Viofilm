@@ -4342,5 +4342,19 @@
     "tmdb_id": 1739731,
     "year": "2026",
     "rating": "جدید"
+  },
+  {
+    "title": "The King of Kings",
+    "date": "2026-12-02T10:38:23.018167",
+    "tmdb_id": 1181107,
+    "year": "2025",
+    "rating": 8.3
+  },
+  {
+    "title": "DreamQuil",
+    "date": "2026-12-02T10:38:23.018167",
+    "tmdb_id": 1125627,
+    "year": "2026",
+    "rating": 6.5
   }
 ]

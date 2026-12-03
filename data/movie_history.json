@@ -4384,5 +4384,19 @@
     "tmdb_id": 1630464,
     "year": "2026",
     "rating": "جدید"
+  },
+  {
+    "title": "The Child",
+    "date": "2026-12-03T23:14:27.473987",
+    "tmdb_id": 1506401,
+    "year": "2026",
+    "rating": 7.9
+  },
+  {
+    "title": "Sense and Sensibility",
+    "date": "2026-12-03T23:14:27.473987",
+    "tmdb_id": 1503762,
+    "year": "2026",
+    "rating": 7.2
   }
 ]

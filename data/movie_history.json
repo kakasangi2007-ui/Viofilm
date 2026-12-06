@@ -4454,5 +4454,19 @@
     "tmdb_id": 1378791,
     "year": "2026",
     "rating": 5.3
+  },
+  {
+    "title": "Avengers: Age of Ultron",
+    "date": "2026-12-06T21:34:51.477131",
+    "tmdb_id": 99861,
+    "year": "2015",
+    "rating": 7.3
+  },
+  {
+    "title": "The Hobbit: An Unexpected Journey",
+    "date": "2026-12-06T21:34:51.477131",
+    "tmdb_id": 49051,
+    "year": "2012",
+    "rating": 7.4
   }
 ]

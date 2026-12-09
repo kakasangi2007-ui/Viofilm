@@ -4524,5 +4524,19 @@
     "tmdb_id": 1581,
     "year": "2006",
     "rating": 7.1
+  },
+  {
+    "title": "Jane Austen Wrecked My Life",
+    "date": "2026-12-09T07:19:13.494949",
+    "tmdb_id": 1082424,
+    "year": "2025",
+    "rating": 6.1
+  },
+  {
+    "title": "Angel's Egg",
+    "date": "2026-12-09T07:19:13.494949",
+    "tmdb_id": 15916,
+    "year": "1985",
+    "rating": 7.7
   }
 ]

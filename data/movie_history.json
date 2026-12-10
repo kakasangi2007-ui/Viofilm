@@ -4552,5 +4552,19 @@
     "tmdb_id": 1480276,
     "year": "2026",
     "rating": 6.0
+  },
+  {
+    "title": "Jumanji: Open World",
+    "date": "2026-12-10T11:13:53.720928",
+    "tmdb_id": 1260649,
+    "year": "2026",
+    "rating": 0.0
+  },
+  {
+    "title": "Greenland 2: Migration",
+    "date": "2026-12-10T11:13:53.720928",
+    "tmdb_id": 840464,
+    "year": "2026",
+    "rating": 6.4
   }
 ]

@@ -4566,5 +4566,19 @@
     "tmdb_id": 840464,
     "year": "2026",
     "rating": 6.4
+  },
+  {
+    "title": "Tears of Neon",
+    "date": "2026-12-11T06:18:10.516202",
+    "tmdb_id": 1046771,
+    "year": "2026",
+    "rating": 6.5
+  },
+  {
+    "title": "Asterix: The Kingdom of Nubia",
+    "date": "2026-12-11T06:18:10.516202",
+    "tmdb_id": 1084728,
+    "year": "2026",
+    "rating": 5.9
   }
 ]

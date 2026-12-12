@@ -4608,5 +4608,19 @@
     "tmdb_id": 346,
     "year": "1954",
     "rating": 8.5
+  },
+  {
+    "title": "Nighthawks",
+    "date": "2026-12-12T13:17:54.827961",
+    "tmdb_id": 1552053,
+    "year": "2026",
+    "rating": "جدید"
+  },
+  {
+    "title": "A Woman's Life",
+    "date": "2026-12-12T13:17:54.827961",
+    "tmdb_id": 1258181,
+    "year": "2026",
+    "rating": 6.4
   }
 ]

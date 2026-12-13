@@ -4636,5 +4636,19 @@
     "tmdb_id": 562,
     "year": "1988",
     "rating": 7.8
+  },
+  {
+    "title": "Bartu Barut",
+    "date": "2026-12-13T11:08:26.451895",
+    "tmdb_id": 1812681,
+    "year": "2026",
+    "rating": "جدید"
+  },
+  {
+    "title": "Minotaur",
+    "date": "2026-12-13T11:08:26.451895",
+    "tmdb_id": 848700,
+    "year": "2026",
+    "rating": 7.3
   }
 ]

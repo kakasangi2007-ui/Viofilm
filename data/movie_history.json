@@ -4622,5 +4622,19 @@
     "tmdb_id": 1258181,
     "year": "2026",
     "rating": 6.4
+  },
+  {
+    "title": "Everest: The Other Side",
+    "date": "2026-12-13T04:54:31.050714",
+    "tmdb_id": 1603262,
+    "year": "2026",
+    "rating": 6.3
+  },
+  {
+    "title": "Die Hard",
+    "date": "2026-12-13T04:54:31.050714",
+    "tmdb_id": 562,
+    "year": "1988",
+    "rating": 7.8
   }
 ]

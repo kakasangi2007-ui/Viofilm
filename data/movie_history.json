@@ -4650,5 +4650,19 @@
     "tmdb_id": 848700,
     "year": "2026",
     "rating": 7.3
+  },
+  {
+    "title": "Gentle Monster",
+    "date": "2026-12-14T04:44:13.806845",
+    "tmdb_id": 1473148,
+    "year": "2026",
+    "rating": 6.7
+  },
+  {
+    "title": "Steven Universe: The Movie",
+    "date": "2026-12-14T04:44:13.806845",
+    "tmdb_id": 537061,
+    "year": "2019",
+    "rating": 8.2
   }
 ]

@@ -4748,5 +4748,19 @@
     "tmdb_id": 1182935,
     "year": "2026",
     "rating": 6.1
+  },
+  {
+    "title": "O.M: Operation Mole",
+    "date": "2026-12-17T03:54:04.142577",
+    "tmdb_id": 1384528,
+    "year": "2026",
+    "rating": 7.6
+  },
+  {
+    "title": "La Vénus électrique",
+    "date": "2026-12-17T03:54:04.142577",
+    "tmdb_id": 1442669,
+    "year": "2026",
+    "rating": 7.2
   }
 ]

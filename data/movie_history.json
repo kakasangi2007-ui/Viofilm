@@ -4762,5 +4762,19 @@
     "tmdb_id": 1442669,
     "year": "2026",
     "rating": 7.2
+  },
+  {
+    "title": "Sonic the Hedgehog 4",
+    "date": "2026-12-17T19:27:27.227307",
+    "tmdb_id": 1401586,
+    "year": "2027",
+    "rating": 0.0
+  },
+  {
+    "title": "Wild Horse Nine",
+    "date": "2026-12-17T19:27:27.227307",
+    "tmdb_id": 891621,
+    "year": "2026",
+    "rating": 7.9
   }
 ]

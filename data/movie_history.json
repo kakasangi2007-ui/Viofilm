@@ -4846,5 +4846,19 @@
     "tmdb_id": 1284465,
     "year": "2026",
     "rating": 6.7
+  },
+  {
+    "title": "Sukiyaki",
+    "date": "2026-12-20T18:53:36.445382",
+    "tmdb_id": 1621673,
+    "year": "2026",
+    "rating": "جدید"
+  },
+  {
+    "title": "National Lampoon's Christmas Vacation",
+    "date": "2026-12-20T18:53:36.445382",
+    "tmdb_id": 5825,
+    "year": "1989",
+    "rating": 7.2
   }
 ]

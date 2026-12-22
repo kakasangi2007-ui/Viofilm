@@ -4902,5 +4902,19 @@
     "tmdb_id": 1599230,
     "year": "2026",
     "rating": 8.5
+  },
+  {
+    "title": "Eyes Wide Shut",
+    "date": "2026-12-22T20:34:14.042879",
+    "tmdb_id": 345,
+    "year": "1999",
+    "rating": 7.5
+  },
+  {
+    "title": "Killing Castro",
+    "date": "2026-12-22T20:34:14.042879",
+    "tmdb_id": 1213643,
+    "year": "2026",
+    "rating": 5.0
   }
 ]

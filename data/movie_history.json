@@ -4972,5 +4972,19 @@
     "tmdb_id": 8966,
     "year": "2008",
     "rating": 6.3
+  },
+  {
+    "title": "The Man with the Bag",
+    "date": "2026-12-25T02:36:47.881430",
+    "tmdb_id": 1137888,
+    "year": "2026",
+    "rating": 6.5
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "date": "2026-12-25T02:36:47.881430",
+    "tmdb_id": 1381071,
+    "year": "2026",
+    "rating": 7.7
   }
 ]

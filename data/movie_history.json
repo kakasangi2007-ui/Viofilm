@@ -5000,5 +5000,19 @@
     "tmdb_id": 1378760,
     "year": "2027",
     "rating": "جدید"
+  },
+  {
+    "title": "Hansel & Gretel's Halloween",
+    "date": "2026-12-26T02:34:50.397811",
+    "tmdb_id": 1741617,
+    "year": "2026",
+    "rating": 6.8
+  },
+  {
+    "title": "The Magic Faraway Tree",
+    "date": "2026-12-26T02:34:50.397811",
+    "tmdb_id": 1140521,
+    "year": "2026",
+    "rating": 7.0
   }
 ]

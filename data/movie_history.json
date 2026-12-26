@@ -5014,5 +5014,19 @@
     "tmdb_id": 1140521,
     "year": "2026",
     "rating": 7.0
+  },
+  {
+    "title": "Bad Day",
+    "date": "2026-12-26T19:19:02.325201",
+    "tmdb_id": 1515392,
+    "year": "2026",
+    "rating": 6.2
+  },
+  {
+    "title": "Spider-Man: Far From Home",
+    "date": "2026-12-26T19:19:02.325201",
+    "tmdb_id": 429617,
+    "year": "2019",
+    "rating": 7.4
   }
 ]

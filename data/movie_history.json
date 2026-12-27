@@ -5042,5 +5042,19 @@
     "tmdb_id": 99,
     "year": "1999",
     "rating": 7.6
+  },
+  {
+    "title": "Ghost Soldier",
+    "date": "2026-12-27T19:58:39.667548",
+    "tmdb_id": 1562642,
+    "year": "2026",
+    "rating": 7.8
+  },
+  {
+    "title": "Thor",
+    "date": "2026-12-27T19:58:39.667548",
+    "tmdb_id": 10195,
+    "year": "2011",
+    "rating": 6.8
   }
 ]

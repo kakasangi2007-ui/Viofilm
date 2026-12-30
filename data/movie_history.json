@@ -5126,5 +5126,19 @@
     "tmdb_id": 283995,
     "year": "2017",
     "rating": 7.6
+  },
+  {
+    "title": "Beware Boiúna",
+    "date": "2026-12-30T20:42:47.618755",
+    "tmdb_id": 1244523,
+    "year": "2026",
+    "rating": 6.3
+  },
+  {
+    "title": "Batman Begins",
+    "date": "2026-12-30T20:42:47.618755",
+    "tmdb_id": 272,
+    "year": "2005",
+    "rating": 7.7
   }
 ]

@@ -5168,5 +5168,19 @@
     "tmdb_id": 1288445,
     "year": "2026",
     "rating": 7.5
+  },
+  {
+    "title": "Blades of the Guardians",
+    "date": "2027-01-01T03:16:22.092863",
+    "tmdb_id": 1305781,
+    "year": "2026",
+    "rating": 8.1
+  },
+  {
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "date": "2027-01-01T03:16:22.092863",
+    "tmdb_id": 453395,
+    "year": "2022",
+    "rating": 7.2
   }
 ]

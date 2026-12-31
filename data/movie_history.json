@@ -5154,5 +5154,19 @@
     "tmdb_id": 1727549,
     "year": "2026",
     "rating": 0.5
+  },
+  {
+    "title": "The Dark Knight Rises",
+    "date": "2026-12-31T20:56:11.270033",
+    "tmdb_id": 49026,
+    "year": "2012",
+    "rating": 7.8
+  },
+  {
+    "title": "Mutiny",
+    "date": "2026-12-31T20:56:11.270033",
+    "tmdb_id": 1288445,
+    "year": "2026",
+    "rating": 7.5
   }
 ]
